@@ -1,1 +1,124 @@
-[]
+[
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
+    "title": "Analist Calitate / Laborant",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "analiza laborator",
+      "calitate"
+    ],
+    "matchPercentage": 85,
+    "reason": "Analize fizico-chimice de laborator, validarea metodelor si managementul calitatii, sarcini direct din specialitate fara cerinta de experienta."
+  },
+  {
+    "url": "https://jobdistrict.ro/locuri-de-munca/specialist-in-domeniul-calitatii",
+    "title": "Specialist in domeniul calitatii Rotterdam Activ",
+    "company": "JOBDISTRICT SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.529Z",
+    "status": "scraped",
+    "tags": [
+      "sudare",
+      "calitate"
+    ],
+    "matchPercentage": 82,
+    "reason": "Controlul calitatii sudurilor cu desen tehnic si AutoCAD, domeniu direct relevant si aproximativ 3 ani experienta."
+  },
+  {
+    "url": "https://jobdistrict.ro/locuri-de-munca/operator-control-nedistructiv",
+    "title": "Operator control nedistructiv",
+    "company": "JOBDISTRICT SRL",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.529Z",
+    "status": "scraped",
+    "tags": [
+      "Controlul calitatii",
+      "Sudare"
+    ],
+    "matchPercentage": 82,
+    "reason": "Examinare nedistructivă VT/MT/UT pe îmbinări sudate și materiale metalice, nivel operator, folosește direct caracterizarea și controlul calității."
+  },
+  {
+    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
+    "title": "Inginer/Proiectant asigurarea calitatii",
+    "company": "TURBOMECANICA SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T14:45:16.505Z",
+    "status": "scraped",
+    "tags": [
+      "calitate",
+      "mediu"
+    ],
+    "matchPercentage": 70,
+    "reason": "Inginer in asigurarea calitatii si management de mediu, competente directe, dar cere certificari multiple si alte facultati."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
+    "title": "DESENATOR TEHNIC",
+    "company": "ARHIMAR SERV SRL",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "Desen tehnic",
+      "CAD"
+    ],
+    "matchPercentage": 70,
+    "reason": "Funcția de desenator tehnic valorifică direct desenul tehnic și proiectarea CAD, iar cerința de sub 3 ani experiență convine unui absolvent, deși domeniul nu acoperă direct materialele."
+  },
+  {
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8787814-junior-r-d-specialist",
+    "title": "Junior R&amp;D Specialist",
+    "company": "SALES CONSULTING SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.122Z",
+    "status": "scraped",
+    "tags": [
+      "Cercetare experimentala",
+      "Controlul calitatii"
+    ],
+    "matchPercentage": 66,
+    "reason": "R&D junior pe produse și ambalaje cu îmbunătățirea calității și audituri, 1-3 ani, parțial aplicabil prin cercetare experimentală și materiale polimerice."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "mediu",
+      "date"
+    ],
+    "matchPercentage": 65,
+    "reason": "Analiza datelor ESG cu focus pe mediu, fara cerinta de experienta, foloseste cunostinte de mediu si prelucrare a datelor."
+  }
+]
