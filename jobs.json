@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
+    "title": "Inginer/Proiectant asigurarea calitatii",
+    "company": "TURBOMECANICA SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T00:42:45.135Z",
+    "status": "scraped",
+    "tags": [
+      "Managementul calitatii",
+      "Controlul calitatii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol tehnic de asigurarea calității în industrie, compatibil cu nivelul mid și cu competențe de management al calității."
+  },
+  {
     "url": "https://jobdistrict.ro/locuri-de-munca/operator-control-nedistructiv",
     "title": "Operator control nedistructiv",
     "company": "JOBDISTRICT SRL",
@@ -11,28 +29,11 @@
     "date": "2026-11-29T21:16:40.529Z",
     "status": "scraped",
     "tags": [
-      "control nedistructiv",
+      "caracterizare materiale",
       "sudare"
     ],
-    "matchPercentage": 78,
-    "reason": "Control nedistructiv pe suduri și materiale metalice folosește direct competențe de caracterizare a materialelor și sudare, la nivel tehnic potrivit."
-  },
-  {
-    "url": "https://www.deltainvest.ro/cariere/reglor-injectie-mase-plastice-sau-reglor-junior-ajutor-reglor-in-cadrul-departamentului-tehnic-injectie",
-    "title": "Reglor Injectie Mase Plastice sau reglor junior/ajutor reglor in cadrul Departamentului Tehnic Injectie",
-    "company": "DELTA INVEST SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.074Z",
-    "status": "scraped",
-    "tags": [
-      "materiale polimerice",
-      "procesare materiale"
-    ],
-    "matchPercentage": 66,
-    "reason": "Reglaj injectie mase plastice foloseste cunostinte de procesare a materialelor polimerice, iar nivelul junior/ajutor reglor este potrivit."
+    "matchPercentage": 70,
+    "reason": "Control nedistructiv al sudurilor și materialelor metalice se potrivește direct, dar cere certificări ISO 9712 nivel 2 și experiență, deci nivelul e discutabil pentru un absolvent."
   },
   {
     "url": "https://jobdistrict.ro/locuri-de-munca/specialist-in-domeniul-calitatii",
@@ -45,47 +46,29 @@
     "date": "2026-11-29T21:16:40.529Z",
     "status": "scraped",
     "tags": [
-      "sudare",
-      "controlul calitatii"
+      "Tehnologia sudare",
+      "Managementul calitatii"
     ],
-    "matchPercentage": 65,
-    "reason": "Controlul calitatii lucrarilor de sudare, foloseste competente de sudare, desen tehnic si control calitate."
+    "matchPercentage": 68,
+    "reason": "Poziție tehnică de calitate în sudură, relevantă parțial pentru materiale și procese, cu experiență la limita nivelului mid."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/Zg1mMaNA9o",
-    "title": "Specialist SMI/ QA",
-    "company": "ELECTROGRUP SA",
+    "url": "https://apply.workable.com/j/B7D57989E3",
+    "title": "PV Inspector",
+    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
     "location": [
-      "Bucuresti",
+      "Arad",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T23:35:49Z",
+    "date": "2026-12-02T01:39:52.783Z",
     "status": "scraped",
     "tags": [
-      "managementul calitatii",
-      "protectia mediului"
+      "Tehnici analiza",
+      "Controlul calitatii"
     ],
-    "matchPercentage": 65,
-    "reason": "Specialist SMI/QA combina managementul calitatii (ISO 9001) cu protectia mediului (ISO 14001) si gestionarea deseurilor, potrivire partiala."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
-    "title": "Specialist SMI/ QA",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Medgidia",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "managementul calitatii",
-      "protectia mediului"
-    ],
-    "matchPercentage": 65,
-    "reason": "Acest rol SMI/QA la Medgidia implica managementul calitatii si conformitate de mediu, potrivire partiala cu competentele tale."
+    "matchPercentage": 62,
+    "reason": "Inspecția EL a modulelor PV implică tehnici de măsurare și control, iar rolul de tehnician poate fi accesibil la nivel entry/junior."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
@@ -99,28 +82,10 @@
     "date": "2026-11-30T07:37:12.915Z",
     "status": "scraped",
     "tags": [
-      "Desen tehnic",
+      "desen tehnic",
       "CAD"
     ],
-    "matchPercentage": 63,
-    "reason": "Post de desenator tehnic care foloseste desenul tehnic si CAD, competente din planul de invatamant, dar domeniul materialelor este doar partial vizat."
-  },
-  {
-    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
-    "title": "Inginer/Proiectant asigurarea calitatii",
-    "company": "TURBOMECANICA SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T17:46:41.848Z",
-    "status": "scraped",
-    "tags": [
-      "managementul calitatii",
-      "asigurarea calitatii"
-    ],
     "matchPercentage": 62,
-    "reason": "Asigurarea si managementul calitatii in industrie aeronautica, potrivire partiala de domeniu la nivel mid."
+    "reason": "Desenator tehnic entry-level folosește direct desenul tehnic și CAD, potrivire parțială de domeniu."
   }
 ]
