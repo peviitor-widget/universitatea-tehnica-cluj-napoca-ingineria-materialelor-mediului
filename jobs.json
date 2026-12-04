@@ -1,91 +1,55 @@
 [
   {
-    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
-    "title": "Inginer/Proiectant asigurarea calitatii",
-    "company": "TURBOMECANICA SA",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3436850",
+    "title": "OPERATOR POLIESTERI ARMATI CU FIBRA DE STICLA",
+    "company": "DELTA BOATS S.R.L.",
     "location": [
-      "Bucuresti",
+      "Copăceni",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T00:42:45.135Z",
+    "date": "2026-12-03T17:59:32.078Z",
     "status": "scraped",
     "tags": [
-      "Managementul calitatii",
-      "Controlul calitatii"
+      "materiale compozite",
+      "procesare materiale"
     ],
     "matchPercentage": 72,
-    "reason": "Rol tehnic de asigurarea calității în industrie, compatibil cu nivelul mid și cu competențe de management al calității."
+    "reason": "Prelucrarea compozitelor polimerice cu fibre de sticlă folosește direct cunoștințe de materiale polimerice și tehnologii de procesare."
   },
   {
-    "url": "https://jobdistrict.ro/locuri-de-munca/operator-control-nedistructiv",
-    "title": "Operator control nedistructiv",
-    "company": "JOBDISTRICT SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.529Z",
-    "status": "scraped",
-    "tags": [
-      "caracterizare materiale",
-      "sudare"
-    ],
-    "matchPercentage": 70,
-    "reason": "Control nedistructiv al sudurilor și materialelor metalice se potrivește direct, dar cere certificări ISO 9712 nivel 2 și experiență, deci nivelul e discutabil pentru un absolvent."
-  },
-  {
-    "url": "https://jobdistrict.ro/locuri-de-munca/specialist-in-domeniul-calitatii",
-    "title": "Specialist in domeniul calitatii Rotterdam Activ",
-    "company": "JOBDISTRICT SRL",
+    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
+    "title": "Analist Calitate / Laborant",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.529Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "Tehnologia sudare",
-      "Managementul calitatii"
+      "analiza laborator",
+      "management calitate"
     ],
-    "matchPercentage": 68,
-    "reason": "Poziție tehnică de calitate în sudură, relevantă parțial pentru materiale și procese, cu experiență la limita nivelului mid."
+    "matchPercentage": 64,
+    "reason": "Analizele fizico-chimice și managementul calității sunt parțial relevante, deși produsele sunt din industria alimentară."
   },
   {
-    "url": "https://apply.workable.com/j/B7D57989E3",
-    "title": "PV Inspector",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
+    "url": "https://unitip.ro/cariere/inginer-calitate",
+    "title": "Inginer Calitate - UNITIP GLOBAL",
+    "company": "UNITIP SRL",
     "location": [
-      "Arad",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:39:52.783Z",
+    "date": "2026-12-03T17:59:32.078Z",
     "status": "scraped",
     "tags": [
-      "Tehnici analiza",
-      "Controlul calitatii"
+      "controlul calității",
+      "caracterizarea materialelor"
     ],
     "matchPercentage": 62,
-    "reason": "Inspecția EL a modulelor PV implică tehnici de măsurare și control, iar rolul de tehnician poate fi accesibil la nivel entry/junior."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
-    "title": "DESENATOR TEHNIC",
-    "company": "ARHIMAR SERV SRL",
-    "location": [
-      "Baia Mare",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.915Z",
-    "status": "scraped",
-    "tags": [
-      "desen tehnic",
-      "CAD"
-    ],
-    "matchPercentage": 62,
-    "reason": "Desenator tehnic entry-level folosește direct desenul tehnic și CAD, potrivire parțială de domeniu."
+    "reason": "Controlul calității în construcții rutiere poate implica testarea și caracterizarea materialelor, potrivire parțială."
   }
 ]
