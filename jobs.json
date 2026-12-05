@@ -1,25 +1,24 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3436850",
-    "title": "OPERATOR POLIESTERI ARMATI CU FIBRA DE STICLA",
-    "company": "DELTA BOATS S.R.L.",
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8825662-inginer-ofertare-debitare-laser",
+    "title": "Inginer ofertare (debitare laser)",
+    "company": "SALES CONSULTING SRL",
     "location": [
-      "Copăceni",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.078Z",
+    "date": "2026-12-05T01:59:48.784Z",
     "status": "scraped",
     "tags": [
-      "materiale compozite",
-      "procesare materiale"
+      "Desen tehnic",
+      "Prelucrare materiale"
     ],
-    "matchPercentage": 72,
-    "reason": "Prelucrarea compozitelor polimerice cu fibre de sticlă folosește direct cunoștințe de materiale polimerice și tehnologii de procesare."
+    "matchPercentage": 65,
+    "reason": "Rol tehnic de ofertare in prelucrarea otelului inoxidabil, care foloseste citirea desenelor tehnice si cunostinte de debitare laser, la nivel entry potrivit absolventului."
   },
   {
-    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
-    "title": "Analist Calitate / Laborant",
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
     "company": "CARMISTIN AGRI S.R.L.",
     "location": [
       "România"
@@ -28,28 +27,81 @@
     "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "analiza laborator",
+      "impact mediu",
       "management calitate"
     ],
-    "matchPercentage": 64,
-    "reason": "Analizele fizico-chimice și managementul calității sunt parțial relevante, deși produsele sunt din industria alimentară."
+    "matchPercentage": 65,
+    "reason": "Rolul entry-level folosește parțial competențe de identificare a impactului asupra mediului și de management al calității prin audituri ESG."
   },
   {
-    "url": "https://unitip.ro/cariere/inginer-calitate",
-    "title": "Inginer Calitate - UNITIP GLOBAL",
-    "company": "UNITIP SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
+    "title": "Specialist SMI/ QA",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "București",
+      "Medgidia",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.078Z",
+    "date": "2026-12-04T14:30:16Z",
     "status": "scraped",
     "tags": [
-      "controlul calității",
-      "caracterizarea materialelor"
+      "protectia mediului",
+      "managementul calitatii"
+    ],
+    "matchPercentage": 65,
+    "reason": "Rol SMI/QA cu accent pe ISO 14001, gestionarea deseurilor si conformitate de mediu, relevant partial pentru protectia mediului, dar fara activitate tehnica de materiale."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/Zg1mMaNA9o",
+    "title": "Specialist SMI/ QA",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:30:16Z",
+    "status": "scraped",
+    "tags": [
+      "protectia mediului",
+      "managementul calitatii"
+    ],
+    "matchPercentage": 65,
+    "reason": "Rol SMI/QA cu accent pe ISO 14001, gestionarea deseurilor si conformitate de mediu, relevant partial pentru protectia mediului, dar fara activitate tehnica de materiale."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639-working-student-claims-management",
+    "title": "Working Student Claims Management",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "controlul calitatii",
+      "metode de testare"
+    ],
+    "matchPercentage": 64,
+    "reason": "Stagiu in managementul reclamatiilor ce implica selectia metodelor de testare si a materialelor, tangenta cu controlul calitatii."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "protectia mediului",
+      "impact industrial"
     ],
     "matchPercentage": 62,
-    "reason": "Controlul calității în construcții rutiere poate implica testarea și caracterizarea materialelor, potrivire parțială."
+    "reason": "Stagiu in protectia mediului in mediu ingineresc, tangenta cu impactul industrial asupra mediului."
   }
 ]
