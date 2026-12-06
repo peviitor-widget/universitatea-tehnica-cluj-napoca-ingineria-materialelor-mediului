@@ -1,107 +1,109 @@
 [
   {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8825662-inginer-ofertare-debitare-laser",
-    "title": "Inginer ofertare (debitare laser)",
-    "company": "SALES CONSULTING SRL",
+    "url": "https://apply.workable.com/j/B421527400",
+    "title": "Coating Inspector",
+    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T01:59:48.784Z",
-    "status": "scraped",
-    "tags": [
-      "Desen tehnic",
-      "Prelucrare materiale"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rol tehnic de ofertare in prelucrarea otelului inoxidabil, care foloseste citirea desenelor tehnice si cunostinte de debitare laser, la nivel entry potrivit absolventului."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
-    "title": "Analist Date ESG",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.014Z",
-    "status": "scraped",
-    "tags": [
-      "impact mediu",
-      "management calitate"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rolul entry-level folosește parțial competențe de identificare a impactului asupra mediului și de management al calității prin audituri ESG."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
-    "title": "Specialist SMI/ QA",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Medgidia",
+      "Tuzla",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:22:07.159Z",
     "status": "scraped",
     "tags": [
-      "protectia mediului",
-      "managementul calitatii"
+      "tratamente de suprafata",
+      "protectie anticoroziva"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol SMI/QA cu accent pe ISO 14001, gestionarea deseurilor si conformitate de mediu, relevant partial pentru protectia mediului, dar fara activitate tehnica de materiale."
+    "matchPercentage": 72,
+    "reason": "Inspector coating pe conducte, rol direct pe tratamente de suprafață și protecție anticorozivă, nivel mediu."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/Zg1mMaNA9o",
-    "title": "Specialist SMI/ QA",
-    "company": "ELECTROGRUP SA",
+    "url": "https://apply.workable.com/j/3D2DA7F065",
+    "title": "Coating Inspector Offshore",
+    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
+    "location": [
+      "Tuzla",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:22:07.159Z",
+    "status": "scraped",
+    "tags": [
+      "tratamente de suprafata",
+      "protectie anticoroziva"
+    ],
+    "matchPercentage": 72,
+    "reason": "Inspector coating offshore pe conducte, rol direct pe tratamente de suprafață și protecție anticorozivă."
+  },
+  {
+    "url": "https://apply.workable.com/j/48F459ED15",
+    "title": "NDT Inspector",
+    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
+    "location": [
+      "Tuzla",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:22:07.159Z",
+    "status": "scraped",
+    "tags": [
+      "tehnici de analiza",
+      "controlul calitatii"
+    ],
+    "matchPercentage": 70,
+    "reason": "Inspector NDT pe suduri de conducte, folosește tehnici de analiză/măsurare și controlul calității materialelor."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support",
+    "title": "Working Student in Manufacturing Engineering Support",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:26:02.788Z",
+    "status": "scraped",
+    "tags": [
+      "procesare materiale",
+      "utilaje tehnologice"
+    ],
+    "matchPercentage": 65,
+    "reason": "Suport in inginerie de fabricatie cu procese si utilaje din planta, potrivire partiala cu tehnologiile de procesare si utilajele tehnologice."
+  },
+  {
+    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
+    "title": "Inginer/Proiectant asigurarea calitatii",
+    "company": "TURBOMECANICA SA",
     "location": [
       "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T14:54:03.376Z",
     "status": "scraped",
     "tags": [
-      "protectia mediului",
-      "managementul calitatii"
+      "managementul calitatii",
+      "impact asupra mediului"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol SMI/QA cu accent pe ISO 14001, gestionarea deseurilor si conformitate de mediu, relevant partial pentru protectia mediului, dar fara activitate tehnica de materiale."
+    "matchPercentage": 62,
+    "reason": "Inginer asigurarea calității și management mediu folosește managementul calității și impactul asupra mediului, dar cere minim 3 ani și e preponderent sistem/audit."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639-working-student-claims-management",
-    "title": "Working Student Claims Management",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://apply.workable.com/j/E2A015BC57",
+    "title": "Piping/Structural/ Welding Inspector",
+    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:35:34.203Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calitatii",
-      "metode de testare"
-    ],
-    "matchPercentage": 64,
-    "reason": "Stagiu in managementul reclamatiilor ce implica selectia metodelor de testare si a materialelor, tangenta cu controlul calitatii."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
-    "title": "Working Student for Health Safety and Environment",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
+      "Tuzla",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:35:34.203Z",
+    "date": "2026-12-05T15:22:07.159Z",
     "status": "scraped",
     "tags": [
-      "protectia mediului",
-      "impact industrial"
+      "tehnologia sudarii",
+      "controlul calitatii"
     ],
-    "matchPercentage": 62,
-    "reason": "Stagiu in protectia mediului in mediu ingineresc, tangenta cu impactul industrial asupra mediului."
+    "matchPercentage": 60,
+    "reason": "Inspector sudură/structuri, folosește tehnologia sudării și controlul calității, dar cere profil 'highly skilled'."
   }
 ]
