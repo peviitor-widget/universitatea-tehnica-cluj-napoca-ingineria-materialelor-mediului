@@ -1,76 +1,5 @@
 [
   {
-    "url": "https://apply.workable.com/j/B421527400",
-    "title": "Coating Inspector",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
-    "location": [
-      "Tuzla",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:22:07.159Z",
-    "status": "scraped",
-    "tags": [
-      "tratamente de suprafata",
-      "protectie anticoroziva"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inspector coating pe conducte, rol direct pe tratamente de suprafață și protecție anticorozivă, nivel mediu."
-  },
-  {
-    "url": "https://apply.workable.com/j/3D2DA7F065",
-    "title": "Coating Inspector Offshore",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
-    "location": [
-      "Tuzla",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:22:07.159Z",
-    "status": "scraped",
-    "tags": [
-      "tratamente de suprafata",
-      "protectie anticoroziva"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inspector coating offshore pe conducte, rol direct pe tratamente de suprafață și protecție anticorozivă."
-  },
-  {
-    "url": "https://apply.workable.com/j/48F459ED15",
-    "title": "NDT Inspector",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
-    "location": [
-      "Tuzla",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:22:07.159Z",
-    "status": "scraped",
-    "tags": [
-      "tehnici de analiza",
-      "controlul calitatii"
-    ],
-    "matchPercentage": 70,
-    "reason": "Inspector NDT pe suduri de conducte, folosește tehnici de analiză/măsurare și controlul calității materialelor."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support",
-    "title": "Working Student in Manufacturing Engineering Support",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "procesare materiale",
-      "utilaje tehnologice"
-    ],
-    "matchPercentage": 65,
-    "reason": "Suport in inginerie de fabricatie cu procese si utilaje din planta, potrivire partiala cu tehnologiile de procesare si utilajele tehnologice."
-  },
-  {
     "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
     "title": "Inginer/Proiectant asigurarea calitatii",
     "company": "TURBOMECANICA SA",
@@ -79,31 +8,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T14:54:03.376Z",
+    "date": "2026-12-06T14:53:22.630Z",
     "status": "scraped",
     "tags": [
-      "managementul calitatii",
-      "impact asupra mediului"
+      "Calitate",
+      "Mediu"
     ],
-    "matchPercentage": 62,
-    "reason": "Inginer asigurarea calității și management mediu folosește managementul calității și impactul asupra mediului, dar cere minim 3 ani și e preponderent sistem/audit."
+    "matchPercentage": 72,
+    "reason": "Rol tehnic de asigurarea calității în industrie (sisteme calitate/mediu) relevant parțial, dar cere minim 3 ani experiență și certificări specifice, depășind profilul junior."
   },
   {
-    "url": "https://apply.workable.com/j/E2A015BC57",
-    "title": "Piping/Structural/ Welding Inspector",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
+    "title": "Specialist SMI/ QA",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "Tuzla",
+      "Medgidia",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:22:07.159Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "tehnologia sudarii",
-      "controlul calitatii"
+      "Managementul calitatii",
+      "Impact mediu"
     ],
-    "matchPercentage": 60,
-    "reason": "Inspector sudură/structuri, folosește tehnologia sudării și controlul calității, dar cere profil 'highly skilled'."
+    "matchPercentage": 62,
+    "reason": "Rol de SMI/QA cu componente de conformitate de mediu si managementul calitatii, partial relevant dar mai administrativ decat tehnic de materiale."
   }
 ]
