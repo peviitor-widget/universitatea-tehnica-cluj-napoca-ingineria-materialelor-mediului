@@ -1,38 +1,19 @@
 [
   {
-    "url": "https://turbomecanica.ro/job/inginer-proiectant-asigurarea-calitatii/",
-    "title": "Inginer/Proiectant asigurarea calitatii",
-    "company": "TURBOMECANICA SA",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639-working-student-claims-management",
+    "title": "Working Student Claims Management",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Bucuresti",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-06T14:53:22.630Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "Calitate",
-      "Mediu"
+      "tehnici de analiză",
+      "controlul calității"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol tehnic de asigurarea calității în industrie (sisteme calitate/mediu) relevant parțial, dar cere minim 3 ani experiență și certificări specifice, depășind profilul junior."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
-    "title": "Specialist SMI/ QA",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Medgidia",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "Managementul calitatii",
-      "Impact mediu"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol de SMI/QA cu componente de conformitate de mediu si managementul calitatii, partial relevant dar mai administrativ decat tehnic de materiale."
+    "matchPercentage": 63,
+    "reason": "Rol de working student în managementul reclamațiilor, cu selecția și optimizarea metodelor de testare și a materialelor, parțial relevant pentru caracterizarea și controlul calității materialelor."
   }
 ]
