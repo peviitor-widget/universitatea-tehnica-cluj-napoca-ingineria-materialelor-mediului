@@ -1,19 +1,56 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639-working-student-claims-management",
-    "title": "Working Student Claims Management",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
     "company": "ROBERT BOSCH SRL",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "tehnici de analiză",
-      "controlul calității"
+      "impact industrial",
+      "protectia mediului"
     ],
-    "matchPercentage": 63,
-    "reason": "Rol de working student în managementul reclamațiilor, cu selecția și optimizarea metodelor de testare și a materialelor, parțial relevant pentru caracterizarea și controlul calității materialelor."
+    "matchPercentage": 62,
+    "reason": "Working student in Health, Safety and Environment intr-un mediu inginoresc, potrivire partiala pe protectia mediului si nivel adecvat."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
+    "title": "Specialist SMI/ QA",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Medgidia",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "managementul calitatii",
+      "protectia mediului"
+    ],
+    "matchPercentage": 60,
+    "reason": "Conformitate SMI/mediu (ISO 9001/14001, gestionarea deșeurilor) — potrivire parțială cu managementul calității și protecția mediului."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/Zg1mMaNA9o",
+    "title": "Specialist SMI/ QA",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "managementul calitatii",
+      "protectia mediului"
+    ],
+    "matchPercentage": 60,
+    "reason": "Conformitate SMI/mediu (ISO 9001/14001, gestionarea deșeurilor) — potrivire parțială cu managementul calității și protecția mediului."
   }
 ]
