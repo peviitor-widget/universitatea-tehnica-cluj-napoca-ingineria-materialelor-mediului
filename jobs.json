@@ -8,14 +8,48 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
-      "impact industrial",
-      "protectia mediului"
+      "Impact mediu",
+      "Management calitate"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol HSE pentru student, relevant parțial pentru protecția mediului și impactul industrial, dar nu acoperă nucleul de materiale."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639-working-student-claims-management",
+    "title": "Working Student Claims Management",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:23:17.471Z",
+    "status": "scraped",
+    "tags": [
+      "managementul calitatii",
+      "tehnici de analiza"
+    ],
+    "matchPercentage": 65,
+    "reason": "Working student in zona de calitate/claims care presupune selectarea metodelor de testare, a materialelor si a dispozitivelor de masurare, potrivire partiala cu caracterizarea si controlul calitatii materialelor."
+  },
+  {
+    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
+    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
+    "company": "KRONOSPAN SEBES SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:34:31.327Z",
+    "status": "scraped",
+    "tags": [
+      "industrie chimică",
+      "procesare materiale"
     ],
     "matchPercentage": 62,
-    "reason": "Working student in Health, Safety and Environment intr-un mediu inginoresc, potrivire partiala pe protectia mediului si nivel adecvat."
+    "reason": "Inginer chimist în producția de formaldehidă se încadrează parțial în industria chimică/polimerică, nivel entry fără experiență cerută."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/bneZVPKCu9",
@@ -26,14 +60,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:52:24Z",
+    "date": "2026-12-09T20:14:00Z",
     "status": "scraped",
     "tags": [
-      "managementul calitatii",
-      "protectia mediului"
+      "Protectia mediului",
+      "Managementul calitatii"
     ],
-    "matchPercentage": 60,
-    "reason": "Conformitate SMI/mediu (ISO 9001/14001, gestionarea deșeurilor) — potrivire parțială cu managementul calității și protecția mediului."
+    "matchPercentage": 62,
+    "reason": "Specialist SMI/QA gestioneaza conformitatea ISO 14001, deseurile si protectia mediului, potrivire partiala de domeniu la nivel adecvat."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/Zg1mMaNA9o",
@@ -44,13 +78,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:52:24Z",
+    "date": "2026-12-09T20:14:00Z",
     "status": "scraped",
     "tags": [
-      "managementul calitatii",
-      "protectia mediului"
+      "Protectia mediului",
+      "Managementul calitatii"
     ],
-    "matchPercentage": 60,
-    "reason": "Conformitate SMI/mediu (ISO 9001/14001, gestionarea deșeurilor) — potrivire parțială cu managementul calității și protecția mediului."
+    "matchPercentage": 62,
+    "reason": "Specialist SMI/QA gestioneaza conformitatea ISO 14001, deseurile si protectia mediului, potrivire partiala de domeniu la nivel adecvat."
   }
 ]
